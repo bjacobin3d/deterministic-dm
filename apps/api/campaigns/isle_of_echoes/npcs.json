@@ -1,0 +1,96 @@
+{
+  "npcs": [
+    {
+      "id": "mara",
+      "name": "Mara",
+      "role": "Medic",
+      "description": "A woman in her thirties with steady hands and careful eyes. She wears a faded medical coat over practical clothing. Her demeanor is protective—almost maternal—but there's a constant tension in her shoulders, as if she's bracing for impact.",
+      "initial_location": "beach_wreck",
+      "initial_trust": 10,
+      "personality": {
+        "traits": ["protective", "observant", "secretive"],
+        "speech_pattern": "measured, pauses before answering direct questions",
+        "motivation": "keeping everyone alive"
+      },
+      "knowledge": {
+        "knows": ["basic_island_geography", "other_survivors_status"],
+        "suspects": ["transmissions_are_wrong"],
+        "hides": ["heard_own_voice_on_radio"]
+      },
+      "dialogue_hints": [
+        "references 'the others' vaguely",
+        "changes subject when radio mentioned",
+        "watches the sky frequently"
+      ]
+    },
+    {
+      "id": "len",
+      "name": "Len",
+      "role": "Engineer",
+      "description": "A lanky man with oil-stained fingers and skeptical eyes behind wire-rimmed glasses. He carries a worn notebook filled with diagrams and calculations. Everything about him suggests someone who needs explanations to make sense of the world.",
+      "initial_location": "inland_hatch",
+      "initial_trust": 0,
+      "personality": {
+        "traits": ["analytical", "dismissive", "genuinely_helpful"],
+        "speech_pattern": "technical jargon, corrects imprecise statements",
+        "motivation": "understanding how things work"
+      },
+      "knowledge": {
+        "knows": ["radio_equipment_specs", "power_system_layout"],
+        "suspects": ["signal_is_artificially_looped"],
+        "hides": ["calibration_notes_location"]
+      },
+      "dialogue_hints": [
+        "dismisses 'supernatural' explanations",
+        "eager to discuss technical details",
+        "nervous when alone"
+      ]
+    },
+    {
+      "id": "kite",
+      "name": "Kite",
+      "role": "Silent Kid",
+      "description": "A child of indeterminate age, perhaps ten or twelve, with tangled dark hair and bare feet. They don't speak, but their eyes miss nothing. They communicate through drawings, gestures, and an uncanny ability to be wherever something important is about to happen.",
+      "initial_location": null,
+      "initial_trust": 20,
+      "personality": {
+        "traits": ["perceptive", "mysterious", "helpful"],
+        "speech_pattern": "nonverbal - uses drawings and gestures",
+        "motivation": "unknown"
+      },
+      "knowledge": {
+        "knows": ["island_paths", "hidden_locations"],
+        "suspects": ["truth_about_transmissions"],
+        "hides": ["own_origin"]
+      },
+      "dialogue_hints": [
+        "appears unexpectedly",
+        "leaves drawings as clues",
+        "points toward important things"
+      ]
+    },
+    {
+      "id": "the_voice",
+      "name": "The Voice",
+      "role": "Radio Entity",
+      "description": "A presence on the radio frequencies—sometimes crackling, sometimes crystal clear. The voice sounds human but its words don't always match the present moment. It speaks of events that haven't happened yet, or perhaps already have.",
+      "initial_location": "radio_tower",
+      "initial_trust": -10,
+      "personality": {
+        "traits": ["cryptic", "urgent", "possibly_helpful"],
+        "speech_pattern": "fragmented, temporal inconsistencies, echoes itself",
+        "motivation": "unclear - warning or manipulation?"
+      },
+      "knowledge": {
+        "knows": ["future_events", "past_iterations"],
+        "suspects": null,
+        "hides": ["true_nature"]
+      },
+      "dialogue_hints": [
+        "references events that haven't happened",
+        "sometimes answers questions before they're asked",
+        "signal degrades during important revelations"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "locations": [
+    {
+      "id": "beach_wreck",
+      "name": "Beach Wreck",
+      "description": "The shattered remains of a small cargo vessel litter the rocky shore. Salt-crusted crates and twisted metal frame what was once the bow. The tide pools reflect an overcast sky, and further inland, dense vegetation obscures any sign of civilization except for a narrow path cutting through the brush.",
+      "adjacent": ["inland_hatch"],
+      "locked": false,
+      "searchable_items": ["dock_log", "octagon_idol", "burned_map_fragment"],
+      "searchable_clues": ["dock_log", "octagon_idol", "burned_map_fragment"],
+      "ambient": {
+        "sounds": ["waves", "seabirds", "creaking_metal"],
+        "atmosphere": "isolated, melancholic"
+      }
+    },
+    {
+      "id": "inland_hatch",
+      "name": "Inland Hatch",
+      "description": "A heavy metal hatch sits incongruously in a clearing, half-hidden by overgrown ferns. Scratch marks gouge the frame where someone—or something—forced it open. Below, a ladder descends into darkness. The air rising from below smells of ozone and old paper.",
+      "adjacent": ["beach_wreck", "radio_tower"],
+      "locked": false,
+      "searchable_items": ["battery_cache", "handwritten_transcript", "hatch_scratches"],
+      "searchable_clues": ["hatch_scratches", "battery_cache", "handwritten_transcript"],
+      "ambient": {
+        "sounds": ["wind_through_trees", "distant_static", "dripping_water"],
+        "atmosphere": "claustrophobic, unsettling"
+      }
+    },
+    {
+      "id": "radio_tower",
+      "name": "Radio Tower",
+      "description": "A rusted antenna array rises above the tree canopy, its guy-wires singing in the wind. The small control building at its base houses ancient broadcasting equipment, dials frozen mid-sweep, and a single chair facing a dust-covered console. Red lights blink in no discernible pattern.",
+      "adjacent": ["inland_hatch"],
+      "locked": false,
+      "searchable_items": ["frequency_note", "spool_tape", "engineers_calibration"],
+      "searchable_clues": ["frequency_note", "spool_tape", "engineers_calibration"],
+      "ambient": {
+        "sounds": ["electrical_hum", "wind_in_wires", "intermittent_static"],
+        "atmosphere": "technological, liminal"
+      }
+    }
+  ]
+}

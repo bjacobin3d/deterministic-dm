@@ -1,0 +1,281 @@
+{
+  "clues": [
+    {
+      "id": "dock_log",
+      "name": "Dock Log",
+      "description": "A waterlogged journal recovered from the wreck. Most pages are illegible, but one entry stands out: a timestamp that reads 03:17—the same time displayed on your watch when you woke on the beach. The entry describes events from 'yesterday' that match your experience of the last hour.",
+      "min_tier": 1,
+      "location_id": "beach_wreck",
+      "required_item": null,
+      "required_npc": null,
+      "required_flags": null,
+      "tension_reward": 8,
+      "triples": [
+        {
+          "subject": "DockLog",
+          "predicate": "timestamp",
+          "object": "03:17",
+          "confidence": 1.0,
+          "kind": "FACT"
+        },
+        {
+          "subject": "DockLog",
+          "predicate": "describes_events",
+          "object": "matches_current_experience",
+          "confidence": 0.9,
+          "kind": "FACT"
+        }
+      ]
+    },
+    {
+      "id": "octagon_idol",
+      "name": "Octagon Idol",
+      "description": "A small stone figure, palm-sized, carved into an octagonal pillar. Each of its eight faces bears a different symbol—one matches the insignia on the radio tower. The stone is warm to the touch, regardless of the ambient temperature.",
+      "min_tier": 1,
+      "location_id": "beach_wreck",
+      "required_item": null,
+      "required_npc": null,
+      "required_flags": null,
+      "tension_reward": 6,
+      "triples": [
+        {
+          "subject": "Idol",
+          "predicate": "has_symbol",
+          "object": "octagon",
+          "confidence": 1.0,
+          "kind": "FACT"
+        },
+        {
+          "subject": "Idol",
+          "predicate": "matches",
+          "object": "radio_tower_insignia",
+          "confidence": 1.0,
+          "kind": "FACT"
+        }
+      ]
+    },
+    {
+      "id": "burned_map_fragment",
+      "name": "Burned Map Fragment",
+      "description": "A partial map, edges charred, showing the island's interior. The hatch location is circled multiple times in different colored inks, as if marked by different people—or the same person at different times. Coordinates are partially visible.",
+      "min_tier": 1,
+      "location_id": "beach_wreck",
+      "required_item": null,
+      "required_npc": null,
+      "required_flags": null,
+      "tension_reward": 5,
+      "triples": [
+        {
+          "subject": "Map",
+          "predicate": "shows_location",
+          "object": "inland_hatch",
+          "confidence": 0.8,
+          "kind": "FACT"
+        },
+        {
+          "subject": "Map",
+          "predicate": "has_multiple_markings",
+          "object": "different_inks",
+          "confidence": 1.0,
+          "kind": "FACT"
+        }
+      ]
+    },
+    {
+      "id": "hatch_scratches",
+      "name": "Hatch Door Scratch Marks",
+      "description": "Deep gouges in the metal frame of the hatch, clearly made by tools rather than animals. The scratches come from the inside. Someone—or multiple someones—desperately tried to get out.",
+      "min_tier": 1,
+      "location_id": "inland_hatch",
+      "required_item": null,
+      "required_npc": null,
+      "required_flags": null,
+      "tension_reward": 10,
+      "triples": [
+        {
+          "subject": "Hatch",
+          "predicate": "has_evidence",
+          "object": "forced_exit_attempt",
+          "confidence": 1.0,
+          "kind": "FACT"
+        },
+        {
+          "subject": "Hatch",
+          "predicate": "scratches_direction",
+          "object": "from_inside",
+          "confidence": 1.0,
+          "kind": "FACT"
+        }
+      ]
+    },
+    {
+      "id": "battery_cache",
+      "name": "Battery Cache",
+      "description": "A hidden compartment beneath the hatch floor contains a stockpile of batteries—some ancient, some disturbingly modern. Labels show manufacture dates spanning decades, yet none show signs of age-appropriate decay.",
+      "min_tier": 2,
+      "location_id": "inland_hatch",
+      "required_item": null,
+      "required_npc": null,
+      "required_flags": null,
+      "tension_reward": 8,
+      "triples": [
+        {
+          "subject": "BatteryCache",
+          "predicate": "suggests",
+          "object": "prior_occupants",
+          "confidence": 1.0,
+          "kind": "FACT"
+        },
+        {
+          "subject": "BatteryCache",
+          "predicate": "anomaly",
+          "object": "dates_inconsistent_with_decay",
+          "confidence": 0.9,
+          "kind": "FACT"
+        }
+      ]
+    },
+    {
+      "id": "handwritten_transcript",
+      "name": "Handwritten Transcript",
+      "description": "Pages of hurried handwriting transcribing radio transmissions. One exchange is circled: someone asking a question, and the response—timestamped three minutes earlier—answering it. In the margin: 'It knows what we'll say.'",
+      "min_tier": 2,
+      "location_id": "inland_hatch",
+      "required_item": null,
+      "required_npc": null,
+      "required_flags": null,
+      "tension_reward": 12,
+      "triples": [
+        {
+          "subject": "Transcript",
+          "predicate": "mentions",
+          "object": "your_next_question",
+          "confidence": 1.0,
+          "kind": "FACT"
+        },
+        {
+          "subject": "Transcript",
+          "predicate": "shows_temporal_anomaly",
+          "object": "answer_before_question",
+          "confidence": 1.0,
+          "kind": "FACT"
+        }
+      ]
+    },
+    {
+      "id": "frequency_note",
+      "name": "Radio Frequency Note",
+      "description": "A yellowed note taped to the radio console listing a frequency that shouldn't exist—it falls between standard bands. Someone has written: 'Only works at 03:17' and underlined it twice.",
+      "min_tier": 2,
+      "location_id": "radio_tower",
+      "required_item": null,
+      "required_npc": null,
+      "required_flags": null,
+      "tension_reward": 10,
+      "triples": [
+        {
+          "subject": "Frequency",
+          "predicate": "type",
+          "object": "nonstandard_band",
+          "confidence": 1.0,
+          "kind": "FACT"
+        },
+        {
+          "subject": "Frequency",
+          "predicate": "activation_time",
+          "object": "03:17",
+          "confidence": 0.9,
+          "kind": "FACT"
+        }
+      ]
+    },
+    {
+      "id": "spool_tape",
+      "name": "Spool Tape",
+      "description": "A reel of magnetic tape, partially unspooled. When played, it contains a voice—your voice—describing events you haven't experienced yet. The recording quality suggests it was made on this very equipment.",
+      "min_tier": 3,
+      "location_id": "radio_tower",
+      "required_item": null,
+      "required_npc": null,
+      "required_flags": null,
+      "tension_reward": 15,
+      "triples": [
+        {
+          "subject": "SpoolTape",
+          "predicate": "contains",
+          "object": "future_voice_recording",
+          "confidence": 1.0,
+          "kind": "FACT"
+        },
+        {
+          "subject": "SpoolTape",
+          "predicate": "voice_identity",
+          "object": "player",
+          "confidence": 0.85,
+          "kind": "RUMOR"
+        }
+      ]
+    },
+    {
+      "id": "kites_drawing",
+      "name": "Kite's Drawing",
+      "description": "A crayon drawing pressed into your hands by the silent child. It shows the radio tower, the octagon symbol, and a storm. But in the sky, instead of lightning, there are numbers: 03:17, repeated in a spiral pattern descending toward the tower.",
+      "min_tier": 2,
+      "location_id": null,
+      "required_item": null,
+      "required_npc": "kite",
+      "required_flags": null,
+      "tension_reward": 10,
+      "triples": [
+        {
+          "subject": "KitesDrawing",
+          "predicate": "depicts",
+          "object": "tower_octagon_storm",
+          "confidence": 1.0,
+          "kind": "FACT"
+        },
+        {
+          "subject": "KitesDrawing",
+          "predicate": "shows_time",
+          "object": "03:17_spiral",
+          "confidence": 1.0,
+          "kind": "FACT"
+        }
+      ]
+    },
+    {
+      "id": "engineers_calibration",
+      "name": "Engineer's Calibration Notes",
+      "description": "Len's notebook, left unattended. One page details his attempts to trace the transmission source. His conclusion, underlined and starred: 'Signal originates from this equipment. Not received—generated. But I never recorded it.' Below: 'Loop interval: 23h 59m 59s.'",
+      "min_tier": 3,
+      "location_id": "radio_tower",
+      "required_item": null,
+      "required_npc": null,
+      "required_flags": ["talked_to_len"],
+      "tension_reward": 15,
+      "triples": [
+        {
+          "subject": "Calibration",
+          "predicate": "proves",
+          "object": "transmission_looping_pattern",
+          "confidence": 1.0,
+          "kind": "FACT"
+        },
+        {
+          "subject": "Calibration",
+          "predicate": "loop_interval",
+          "object": "23:59:59",
+          "confidence": 1.0,
+          "kind": "FACT"
+        },
+        {
+          "subject": "Transmission",
+          "predicate": "origin",
+          "object": "local_equipment",
+          "confidence": 0.95,
+          "kind": "FACT"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "isle_of_echoes",
+  "name": "Isle of Echoes",
+  "description": "A remote island with mysterious radio transmissions. Something isn't right about time here.",
+  "version": "1.0.0",
+  "starting_location": "beach_wreck",
+  "starting_stats": {
+    "TECH": 2,
+    "OBSERVE": 2,
+    "CHARM": 2
+  },
+  "mystery_summary": "The radio tower broadcasts recordings that appear to be from the future. Determine whether a time loop is real, someone is staging it, or the island is replaying stored transmissions.",
+  "estimated_playtime": "30-60 minutes",
+  "total_clues": 10,
+  "endings": [
+    {
+      "id": "time_loop",
+      "name": "Temporal Recursion",
+      "required_clues": ["dock_log", "spool_tape", "engineers_calibration"]
+    },
+    {
+      "id": "staged",
+      "name": "The Performance",
+      "required_clues": ["handwritten_transcript", "battery_cache", "frequency_note"]
+    },
+    {
+      "id": "replay",
+      "name": "Echo Chamber",
+      "required_clues": ["octagon_idol", "kites_drawing", "engineers_calibration"]
+    }
+  ]
+}
